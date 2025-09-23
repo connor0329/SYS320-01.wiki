@@ -22,6 +22,8 @@ Ex: $tableRecords = @()
 
 ### **$words = $logsNotformatted[$i].Split("")** 
 
+
+
 Function to split string up word by word and assign it to the variable "words" which becomes an array of each word
 
 * $logNotformatted[$i] --> grabs one log line 
