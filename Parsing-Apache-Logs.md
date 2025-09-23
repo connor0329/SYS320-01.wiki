@@ -27,5 +27,7 @@ Ex: $tableRecords = @()
 
 Example : 
 
+Say you have a one liner of string like this "127.0.0.1 - - [25/Sep/2025:14:32:10 -0400] "GET /index.html HTTP/1.1" 200 1024"
+
 
 
