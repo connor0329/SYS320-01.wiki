@@ -16,7 +16,8 @@
 Ex: $tableRecords = @()
 
 **for($i=0; $i -lt $Variable.Count; $i++) {** 
-* $i=0 -->
+* $i=0 --> Starts the Counter at 0 
+* $i -lt $Variable.Count --> keeps looping as long as $i is less than the total number of "$Variable.Count"
 
 
 
