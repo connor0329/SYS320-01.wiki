@@ -13,4 +13,4 @@
 * $a = @(1,2,3) makes an array
 * $a = @() makes an empty array 
    
-   Ex: $tableRecords = @()
+Ex: $tableRecords = @()
