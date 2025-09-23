@@ -13,7 +13,14 @@
    
    Ex: $logsNotformatted = Get-Content C:\xampp\apache\logs\access.log
 
-**@()** : Used to create an array
+
+
+**@()** 
+
+
+
+Used to create an array
+
 * $a = @(1,2,3) makes an array
 * $a = @() makes an empty array 
    
