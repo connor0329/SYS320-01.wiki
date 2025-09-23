@@ -9,4 +9,6 @@ Get-Content: reads the contents of a file and outputs it line by line (just like
    Ex: Get-Content C:\xampp\apache\logs\access.log
 
 @() : Used to create an array
-* l
+* $a = @(1,2,3) makes an array
+* $a = @() makes an empty array 
+   Ex: $tableRecords = @()
