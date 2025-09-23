@@ -17,4 +17,7 @@ Ex: $tableRecords = @()
 
 **for ($i = 0; $i -lt $"Variable".Count; $i++) {** 
 
+
+
+
 ** for($i=0; $i -lt $"Variable:.Count; $i++) { ** 
