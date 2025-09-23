@@ -14,3 +14,6 @@
 * $a = @() makes an empty array 
    
 Ex: $tableRecords = @()
+
+**for ($i = 0; $i -lt $"Variable".Count; $i++) {** 
+* 
