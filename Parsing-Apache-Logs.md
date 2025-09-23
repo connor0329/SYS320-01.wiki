@@ -25,6 +25,7 @@ Ex: $tableRecords = @()
 * .Split("") 
 * $words = becomes an array of all of the words
 
+Example : 
 
 
 
