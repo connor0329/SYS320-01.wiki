@@ -39,5 +39,19 @@ Example :
 
 Say you have a one liner of string like this "127.0.0.1 - - [25/Sep/2025:14:32:10 -0400] "GET /index.html HTTP/1.1" 200 1024"
 
+After the split:
+
+$words[0]  = 127.0.0.1       # client IP
+$words[1]  = -               
+$words[2]  = -               
+$words[3]  = [25/Sep/2025:14:32:10
+$words[4]  = -0400]
+$words[5]  = "GET
+$words[6]  = /index.html
+$words[7]  = HTTP/1.1"
+$words[8]  = 200
+$words[9]  = 1024
+
+
 
 
