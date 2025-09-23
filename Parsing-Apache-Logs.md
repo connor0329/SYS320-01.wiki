@@ -15,12 +15,12 @@
    
 Ex: $tableRecords = @()
 
-**for($i=0; $i -lt $logsNotformatted.Count; $i++) {** : Creates a for loop that goes through each line in the $logsNotFormatted array
+**for($i=0; $i -lt $logsNotformatted.Count; $i++)** : Creates a for loop that goes through each line in the $logsNotFormatted array
 * $i=0 --> Starts the Counter at 0 
 * $i -lt $logsNotformatted.Count --> Keeps looping as long as $i is less than the total number of "$logsNotformatted.Count"
 * $i++ --> After each loop add 1 to $i
 
-**$words = $logsNotformatted[$i].Split("");** : function to split string up word by word and assign it to the variable "words" which becomes an array of each word
+**$words = $logsNotformatted[$i].Split("")** : function to split string up word by word and assign it to the variable "words" which becomes an array of each word
 * $logNotformatted[$i] --> grabs one log line 
 * .Split("") 
 * $words = becomes an array of all of the words
