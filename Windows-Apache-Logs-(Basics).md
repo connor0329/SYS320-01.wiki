@@ -44,3 +44,6 @@ IP addresses that have visited the given page or referred from, with the given w
 Use dot notation to call your function from a file called main.ps1
 (Count the IP addresses as you did in Deliverable 8)
 
+<img width="610" height="96" alt="image" src="https://github.com/user-attachments/assets/8197e763-1261-49ba-909b-9415a20dc044" />
+
+
