@@ -28,6 +28,10 @@
 
 <img width="312" height="103" alt="image" src="https://github.com/user-attachments/assets/897673c0-0527-46ba-956c-d959e256c7f1" />
 
+Code:
+
+
+
 # Main Script
 
 **Write a function in a file called Apache-Logs.ps1 that will take 3 inputs:**
