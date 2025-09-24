@@ -1,0 +1,19 @@
+# Lab
+
+### List all of the apache logs of xampp
+
+<img width="871" height="422" alt="image" src="https://github.com/user-attachments/assets/95037708-c518-4c14-b8c9-250f39e4b0e5" />
+
+### List only the last 5 apache logs of xampp
+
+<img width="873" height="141" alt="image" src="https://github.com/user-attachments/assets/c03f4085-37ff-4a71-8838-5278e8abc6ad" />
+
+### Display only logs that contain 404 or 400
+
+<img width="868" height="383" alt="image" src="https://github.com/user-attachments/assets/865d1545-0510-40de-a685-cd254eed8234" />
+
+### Display only logs that do not contain 200
+
+<img width="872" height="433" alt="image" src="https://github.com/user-attachments/assets/ab1518a8-69c9-4df1-97d3-137cdbb9980c" />
+
+### 
