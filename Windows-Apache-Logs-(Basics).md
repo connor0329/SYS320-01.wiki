@@ -24,12 +24,18 @@
 
 <img width="315" height="254" alt="image" src="https://github.com/user-attachments/assets/bfe8feaa-8f22-4841-9dda-3c02bc84004f" />
 
+Code:
+
+<img width="574" height="220" alt="image" src="https://github.com/user-attachments/assets/e12dba87-6024-4ddc-af4f-6beb1a46949e" />
+
+
 ### Count $ips from Number 8
 
 <img width="312" height="103" alt="image" src="https://github.com/user-attachments/assets/897673c0-0527-46ba-956c-d959e256c7f1" />
 
 Code:
 
+<img width="655" height="302" alt="image" src="https://github.com/user-attachments/assets/b1e80e54-c8c1-4da7-a5cc-0b14b8814602" />
 
 
 # Main Script
