@@ -16,4 +16,8 @@
 
 <img width="872" height="433" alt="image" src="https://github.com/user-attachments/assets/ab1518a8-69c9-4df1-97d3-137cdbb9980c" />
 
-### 
+### From every file with the .log extension, only get logs that have the word "error"
+
+<img width="680" height="87" alt="image" src="https://github.com/user-attachments/assets/57871ea4-73fd-4512-8419-af8b86f70fda" />
+
+###
