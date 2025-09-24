@@ -23,3 +23,8 @@
 ### Display only IP addresses for 404 (Not Found) records
 
 <img width="315" height="254" alt="image" src="https://github.com/user-attachments/assets/bfe8feaa-8f22-4841-9dda-3c02bc84004f" />
+
+### Count $ips from Number 8
+
+<img width="312" height="103" alt="image" src="https://github.com/user-attachments/assets/897673c0-0527-46ba-956c-d959e256c7f1" />
+
