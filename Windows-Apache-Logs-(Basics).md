@@ -20,6 +20,11 @@
 
 <img width="680" height="87" alt="image" src="https://github.com/user-attachments/assets/57871ea4-73fd-4512-8419-af8b86f70fda" />
 
+Code:
+
+<img width="525" height="127" alt="image" src="https://github.com/user-attachments/assets/eabff5e6-4e01-42c9-834b-d3da4ee89c53" />
+
+
 ### Display only IP addresses for 404 (Not Found) records
 
 <img width="315" height="254" alt="image" src="https://github.com/user-attachments/assets/bfe8feaa-8f22-4841-9dda-3c02bc84004f" />
