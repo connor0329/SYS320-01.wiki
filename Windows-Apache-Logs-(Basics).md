@@ -31,9 +31,13 @@
 # Main Script
 
 1. Write a function in a file called Apache-Logs.ps1 that will take 3 inputs:
+
 A) The page visited or referred from (index.html, page1.html, ...)
+
 B) HTTP code returned
+
 C) Name of the web browser
+
 Gives 1 output:
 IP addresses that have visited the given page or referred from, with the given web browser, and got the given HTTP response
 
