@@ -30,7 +30,7 @@
 
 # Main Script
 
-1. Write a function in a file called Apache-Logs.ps1 that will take 3 inputs:
+**Write a function in a file called Apache-Logs.ps1 that will take 3 inputs:**
 
 A) The page visited or referred from (index.html, page1.html, ...)
 
