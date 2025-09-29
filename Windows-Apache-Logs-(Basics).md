@@ -113,5 +113,20 @@ main.ps1
 
 **How it works**
 
+1. `$notfounds = Get-Content ... | Select-String '404'`
+
+   * Reads the apache log, `apache.log`
+   * Select-String returns objects for lines that have the `404` error code
+   * Saves all objects into an array `$notfounds`
+
+2. `[regex] "\d{1,3}(\.\d{1,3}){3}"`
+
+   * Matches four 1-3 digit (Ex: 1, 10, 100) groups separated by dots 
+
+3. `$ipsUnorganized = $regex.Matches($notfounds)`
+
+   * Runs the regex against `$notfounds` and returns a collection of match objects
+   * Saves all the matching objects into an array `$ipsUnorganized`
+
 
 
