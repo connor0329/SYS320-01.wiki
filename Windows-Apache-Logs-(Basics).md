@@ -130,6 +130,7 @@ main.ps1
 
 4. <img width="449" height="65" alt="image" src="https://github.com/user-attachments/assets/796ed776-f994-4153-a025-f966857b783a" />
 
-   * '$ips': Starts an empty Array
-   * 'for ($i = 0; $i -lt $ipsUnorganized.Count; $i++)`: loops through `$ipsUnorganized` until there are 
+   * `$ips`: Starts an empty Array
+   * `for ($i = 0; $i -lt $ipsUnorganized.Count; $i++)`: loops through `$ipsUnorganized` until every object has been selected
+   *  `$ips += [pscustomobject]@{ "IP" = $ipsUnorganized[$i].Value`: 
 
