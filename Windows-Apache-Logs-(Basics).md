@@ -79,7 +79,7 @@ main.ps1
 **What it does**
 
 * Searches every '*.log' in C:\xampp\apache\logs\ for the word erorr
-* Saves all matches to $A
+* Saves 'all' matches to $A
 
 
 
