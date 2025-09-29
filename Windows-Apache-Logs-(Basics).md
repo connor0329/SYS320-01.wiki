@@ -106,6 +106,12 @@ main.ps1
 
 **What it does**
 
-*
+* Finds access log lines that have the HTTP `404` error code
+* Uses a regex to filter out IP addresses from those lines 
+* Takes each match in a small object `([pscustomobject])` with an `IP` field 
+* Prints out only the IPs in the **10.*** private range
+
+**How it works**
+
 
 
