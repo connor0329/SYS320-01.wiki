@@ -82,7 +82,9 @@ main.ps1
 * Saves all matches to `$A`
 * Prints the **last 5** matches 
 
+**How it Works**
 
+1. `Get-ChildItem C:\xampp\apache\logs\*.log`
 
 
 
