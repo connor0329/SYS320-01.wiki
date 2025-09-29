@@ -76,5 +76,8 @@ main.ps1
 
 ### [w4n1.ps1](#from-every-file-with-the-log-extension-only-get-logs-that-have-the-word-error)
 
+**What it does**
+
+
 
 
