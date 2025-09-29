@@ -133,7 +133,11 @@ main.ps1
    * `$ips`: Starts an empty Array
    * `for ($i = 0; $i -lt $ipsUnorganized.Count; $i++)`: loops through `$ipsUnorganized` until every match object has been selected
    *  `$ips += [pscustomobject]@{ "IP" = $ipsUnorganized[$i].Value`
+      * Creates a structured object 
+      * Assigns each index's (`[$i]`) value in `$ipsUnorganized` to the `IP` Property 
       * Appends each new object to the $ips array
-      * 
-      * Assigns each index's value in `$ipsUnorganized` 
+
+5. `$ips | Where-Object { $_.IP -ilike "10.*" }`
+
+   * Prints out all objects within the `$ips` array that start with 
 
