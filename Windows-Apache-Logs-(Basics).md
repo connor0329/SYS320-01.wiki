@@ -85,7 +85,23 @@ main.ps1
 **How it Works**
 
 1. `Get-ChildItem C:\xampp\apache\logs\*.log`
-* d
+
+* Lists all files in the logs folder that have the `.log` extension
+
+2. `| Select-String 'error'`
+
+* Search inside those files for the pattern `error`
+
+3. `$A = ...`
+
+* Saves all matches into an array `$A`
+
+4. `$A[-5..-1]`
+
+* `-5..1` = slice the last 5 matches in `$A` (oldest-->newest order in that slice)
+* Prints the last 5 matches in the array `$A`
+
+
 
 
 
