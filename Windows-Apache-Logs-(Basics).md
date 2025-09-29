@@ -169,4 +169,26 @@ main.ps1
 
 2. `$logs = Get-Content C:\xampp\apache\logs\access.log`
 
-   *  
+   * Loads each log line from `\access.log`as a string into the array
+
+3. `$filtered = $logs | Where-Object {
+    $_ -like "*$page*" -and
+    $_ -like "*$code*" -and
+    $_ -like "*$browser*"
+}
+`
+
+   * Keeps only lines that contain all three parameters and puts them in the $filtered array
+
+4. `[regex] "\d{1,3}(\.\d{1,3}){3}"`
+
+   * Matches four 1-3 digit (Ex: 1, 10, 100) groups separated by dots 
+
+5. `$ipsUnorganized = $regex.Matches($notfounds)`
+
+   * Runs the regex against `$notfounds` and returns a collection of match objects
+   * Saves all the matching objects into an array `$ipsUnorganized`
+
+6. 
+
+
