@@ -85,6 +85,7 @@ main.ps1
 **How it Works**
 
 1. `Get-ChildItem C:\xampp\apache\logs\*.log`
+* d
 
 
 
