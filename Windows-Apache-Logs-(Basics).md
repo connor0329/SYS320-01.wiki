@@ -128,5 +128,8 @@ main.ps1
    * Runs the regex against `$notfounds` and returns a collection of match objects
    * Saves all the matching objects into an array `$ipsUnorganized`
 
+4. <img width="449" height="65" alt="image" src="https://github.com/user-attachments/assets/796ed776-f994-4153-a025-f966857b783a" />
+
+
 
 
