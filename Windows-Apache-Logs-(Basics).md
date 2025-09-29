@@ -139,5 +139,7 @@ main.ps1
 
 5. `$ips | Where-Object { $_.IP -ilike "10.*" }`
 
-   * Prints out all objects within the `$ips` array that's property (`$_.IP`) has string containing 
+   * Prints out all objects within the `$ips` array that's property (`$_.IP`) has string containing `"10.*"`
+
+
 
