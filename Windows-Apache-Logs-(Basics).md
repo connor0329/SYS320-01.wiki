@@ -142,4 +142,4 @@ main.ps1
    * Prints out all objects within the `$ips` array that's property (`$_.IP`) has string containing `"10.*"`
 
 
-### [apache]
+### [ApacheLogs.ps1](#main-script)
