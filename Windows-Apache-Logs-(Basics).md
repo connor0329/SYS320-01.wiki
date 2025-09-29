@@ -189,6 +189,14 @@ main.ps1
    * Runs the regex against `$notfounds` and returns a collection of match objects
    * Saves all the matching objects into an array `$ipsUnorganized`
 
-6. 
+6.  <img width="449" height="65" alt="image" src="https://github.com/user-attachments/assets/796ed776-f994-4153-a025-f966857b783a" />
+
+   * `$ips`: Starts an empty Array
+   * `for ($i = 0; $i -lt $ipsUnorganized.Count; $i++)`: loops through `$ipsUnorganized` until every match object has been selected
+   *  `$ips += [pscustomobject]@{ "IP" = $ipsUnorganized[$i].Value`
+      * Creates a structured object 
+      * Assigns each index's (`[$i]`) value in `$ipsUnorganized` to the `IP` Property 
+      * Appends each new object to the $ips array
+
 
 
