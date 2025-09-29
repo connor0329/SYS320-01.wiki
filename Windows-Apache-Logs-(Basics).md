@@ -143,3 +143,10 @@ main.ps1
 
 
 ### [ApacheLogs.ps1](#main-script)
+
+**What it does**
+
+* Reads the Apache access.log
+* Filters log lines that match the specified file path, HTTP code, and browser by the user
+* Extracts the IP addresses from those filtered lines using a specified regex
+* 
