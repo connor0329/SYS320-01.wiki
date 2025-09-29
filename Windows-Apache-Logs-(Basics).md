@@ -149,4 +149,6 @@ main.ps1
 * Reads the Apache access.log
 * Filters log lines that match the specified file path, HTTP code, and browser by the user
 * Extracts the IP addresses from those filtered lines using a specified regex
-* 
+* Normalizes each match into a `[pscustomobject]` with an IP property
+* Groups and counts repeating IPs to show which addresses matched and how many times
+* Returns a table with the `Count` and `Name` (IP)
