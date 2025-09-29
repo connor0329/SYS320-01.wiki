@@ -86,11 +86,11 @@ main.ps1
 
 1. `Get-ChildItem C:\xampp\apache\logs\*.log`
 
-* Lists all files in the logs folder that have the `.log` extension
+   * Lists all files in the logs folder that have the `.log` extension
 
 2. `| Select-String 'error'`
 
-* Search inside those files for the pattern `error`
+   * Search inside those files for the pattern `error`
 
 3. `$A = ...`
 
@@ -102,7 +102,7 @@ main.ps1
    * Prints the last 5 matches in the array `$A`
 
 
-
+### []
 
 
 
