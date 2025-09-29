@@ -94,12 +94,12 @@ main.ps1
 
 3. `$A = ...`
 
-* Saves all matches into an array `$A`
+   * Saves all matches into an array `$A`
 
 4. `$A[-5..-1]`
 
-* `-5..1` = slice the last 5 matches in `$A` (oldest-->newest order in that slice)
-* Prints the last 5 matches in the array `$A`
+   * `-5..1` = slice the last 5 matches in `$A` (oldest-->newest order in that slice)
+   * Prints the last 5 matches in the array `$A`
 
 
 
