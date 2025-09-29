@@ -152,3 +152,12 @@ main.ps1
 * Normalizes each match into a `[pscustomobject]` with an IP property
 * Groups and counts repeating IPs to show which addresses matched and how many times
 * Returns a table with the `Count` and `Name` (IP)
+
+**How it works**
+
+1. `function Get-ApacheIPs {
+    param (
+        [string]$page,
+        [string]$code,
+        [string]$browser
+    )`
