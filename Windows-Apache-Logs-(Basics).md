@@ -161,3 +161,12 @@ main.ps1
         [string]$code,
         [string]$browser
     )`
+
+* Defines the name for a function that takes multiple parameters from the user
+   * $page --> file path
+   * $code --> HTTP status code
+   * $browser --> browser identifier inside the User-Agent
+
+2. `$logs = Get-Content C:\xampp\apache\logs\access.log`
+
+   *  
