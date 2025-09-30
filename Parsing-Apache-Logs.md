@@ -69,7 +69,17 @@ Creates a pscustomobject for each line and assigns each index in the `$words` ar
    * `$words[10]`: Referrer
 
 
-### `return $tableRecords | Where-Object { $_.IP -ilike "10.*" }`
+### **return $tableRecords | Where-Object { $_.IP -ilike "10.*" }**
+
+
+
+### **$tableRecords = ApacheLogs1**
+
+Calls the function `ApacheLogs1` and stores the results in `$tableRecords`
+
+### **$tableRecords | Format-Table -AutoSize -Wrap**
+
+Displays the results in a clean table with automatic column sizing and wrapping for long objects
 
 
 
