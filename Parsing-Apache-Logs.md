@@ -58,7 +58,19 @@ After the split:
 
 <img width="523" height="123" alt="image" src="https://github.com/user-attachments/assets/5b5c7c8f-f447-4a70-b255-f3ef68f8b012" />
 
-Creates 
+Creates a pscustomobject for each line and assigns each index in the `$words` array a property
+
+   * `$words[0]`: IP address 
+   * `$words[3]`: Timestamp 
+   * `$words[5]`: Request Method 
+   * `$words[6]`: Requested Page
+   * `$words[7]`: Protocol Version
+   * `$words[8]`: Response code 
+   * `$words[10]`: Referrer
+
+
+### `return $tableRecords | Where-Object { $_.IP -ilike "10.*" }`
+
 
 
 
