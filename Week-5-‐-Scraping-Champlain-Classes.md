@@ -17,4 +17,36 @@
 <img width="443" height="586" alt="image" src="https://github.com/user-attachments/assets/5880d5c8-bc03-45ad-b055-ac684c387a9b" />
 
 
-### 3. 
+### 3. List all the classes of the instructor Furkan Paligu
+
+<img width="702" height="122" alt="image" src="https://github.com/user-attachments/assets/8075f021-e4d8-4ac3-98c7-7c2f5d5619a2" />
+
+
+<img width="267" height="555" alt="image" src="https://github.com/user-attachments/assets/73927be5-ad23-4118-bca7-246b15e25c0f" />
+
+
+### 4. List all the classes of JOYC 310 on Mondays, only display Class Code and Times. Sort by Start Time
+
+<img width="690" height="49" alt="image" src="https://github.com/user-attachments/assets/ad0b681e-88c9-4873-9d27-7b0c063780e7" />
+
+
+<img width="259" height="187" alt="image" src="https://github.com/user-attachments/assets/02695a09-1764-44e7-bfef-609880e29b0e" />
+
+
+### 5. Make a list of all the instructors that teach at least 1 course in one of the courses: SYS, NET, SEC, FOR, CSI, DAT. Sort by name and make it unique
+
+<img width="620" height="176" alt="image" src="https://github.com/user-attachments/assets/851d3283-c31a-40fd-a445-75c4ba88a7cb" />
+
+
+<img width="312" height="507" alt="image" src="https://github.com/user-attachments/assets/1d108989-1f5b-4cf3-991f-c2c9ce564fa7" />
+
+
+### 6. Group all the instructors by the number of classes they are teaching, sort by the number of classes they are teaching
+
+<img width="826" height="46" alt="image" src="https://github.com/user-attachments/assets/8f309e5e-8890-4286-96af-62fa2aed7523" />
+
+
+<img width="261" height="574" alt="image" src="https://github.com/user-attachments/assets/247b45f3-d7b8-4d88-99e6-402cdf3fa94a" />
+
+
+
