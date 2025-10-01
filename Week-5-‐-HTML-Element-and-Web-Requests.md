@@ -32,4 +32,6 @@
 <img width="331" height="95" alt="image" src="https://github.com/user-attachments/assets/2178f5f2-3e73-47e1-a9da-a576cf6fb669" />
 
 
-### 5. 
+### 5. Print innerText of every div element that has the class as “div-1”
+
+
