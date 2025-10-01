@@ -24,4 +24,12 @@
 <img width="334" height="74" alt="image" src="https://github.com/user-attachments/assets/302b83e2-fd25-4619-8326-85be6830e713" />
 
 
-### 4. 
+### 4. Get outer text of every element with the tag h2
+
+<img width="663" height="276" alt="image" src="https://github.com/user-attachments/assets/71827281-9061-40e2-8cc1-107b15d78f93" />
+
+
+<img width="331" height="95" alt="image" src="https://github.com/user-attachments/assets/2178f5f2-3e73-47e1-a9da-a576cf6fb669" />
+
+
+### 5. 
