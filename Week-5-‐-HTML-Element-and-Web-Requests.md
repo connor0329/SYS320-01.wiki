@@ -8,7 +8,7 @@
 <img width="309" height="31" alt="image" src="https://github.com/user-attachments/assets/52d98b45-65a9-460b-9366-560df9e13359" />
 
 
-### 2. Get the links as HTML elements.
+### 2. Get the links as HTML elements
 
 <img width="653" height="131" alt="image" src="https://github.com/user-attachments/assets/8af547e5-77c6-435d-9f04-e113cde03db6" />
 
@@ -16,3 +16,12 @@
 <img width="431" height="150" alt="image" src="https://github.com/user-attachments/assets/eef52042-4260-4013-af1c-ce6e03ce3232" />
 
 
+### 3. Get the links and display only the URL and its text
+
+<img width="655" height="166" alt="image" src="https://github.com/user-attachments/assets/d93561ae-4b42-47d4-aece-42ac03b01c44" />
+
+
+<img width="334" height="74" alt="image" src="https://github.com/user-attachments/assets/302b83e2-fd25-4619-8326-85be6830e713" />
+
+
+### 4. 
