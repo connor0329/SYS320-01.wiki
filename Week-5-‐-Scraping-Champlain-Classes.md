@@ -68,7 +68,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * Stores the result in the `$page` variable, which has not just raw HTML but an object with many useful properties 
 * Creates a parsed representation of the webpage that we can interact with
 
-2. Accessing the HTML Structure
+**2. Accessing the HTML Structure**
 
 `$trs = $page.ParsedHtml.body.getElementsByTagName("tr")`
 
@@ -78,7 +78,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
    * Returns and array-like collection of all table rows that is stored in the `$trs` variable
 * The parsed structure allows you to navigate the HTML like a tree of elements instead of working with raw text
 
-3. Preparing for Data Collection
+**3. Preparing for Data Collection**
 
 `FullTable = @()`
 
@@ -86,7 +86,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * Gives storage spave for collecting data as each table row is processed 
 * The array grows as items are added during the loop
 
-4. Looping through each row
+**4. Looping through each row**
 
 `for($i=1; $i -lt $trs.Length; $i++){`
 
@@ -95,4 +95,12 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * Continues while $i is less than the total number of rows 
 * Increments $i by one after each iteration to move to the next row
 
-5. 
+**5. Extracting Cell Data**
+
+`$tds = $trs[$i].getElementsByTagName("td")`
+
+* Accesses one specific table row using `$trs[$i]`, where `$i` represents the current loop position
+* Calls `getElementsByTageName("td")`to retrieve all table data cells within that row 
+   * Each cell contains one piece of information like class code, title, or instructor name
+* Stores the collection of cells in $tds, which you can accessed by index
+* Creates a structured way to access individual pieces of data from the current row 
