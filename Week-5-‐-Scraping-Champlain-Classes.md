@@ -58,7 +58,9 @@
 
 The `gatherClasses.ps1` extracts structured data from an HTML table on a web page and organize it into a PowerShell object that can be easily manipulated and queried. This script scrapes course information from a college course listing webpage and returns it as a collection of custom objects
 
-1. `$page = Invoke-WebRequest -TimeoutSec 2 http://10.0.17.19/Courses2025FA.html`
+1. Fetching the Web Page
+
+`$page = Invoke-WebRequest -TimeoutSec 2 http://10.0.17.19/Courses2025FA.html`
 
 * Uses `Invoke-WebRequest`, Powershell's cmdlet for making HTTP request
    * Opens a web browser and loads the page, but captures the HTML code and metadata instead of actually displaying it 
@@ -66,10 +68,31 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * Stores the result in the `$page` variable, which has not just raw HTML but an object with many useful properties 
 * Creates a parsed representation of the webpage that we can interact with
 
-2. `$trs = $page.ParsedHtml.body.getElementsByTagName("tr")`
+2. Accessing the HTML Structure
+
+`$trs = $page.ParsedHtml.body.getElementsByTagName("tr")`
 
 * `ParsedHtml` property gives access to the Document Object Model (DOM) structure 
 * `.body` accesses the body element containing all visible webpage content 
 * `getElementsByTageName("tr")` is a DOM method that locates every table row ("tr") element in the HTML
    * Returns and array-like collection of all table rows that is stored in the `$trs` variable
 * The parsed structure allows you to navigate the HTML like a tree of elements instead of working with raw text
+
+3. Preparing for Data Collection
+
+`FullTable = @()`
+
+* Creates an empty array using the `@()` syntax
+* Gives storage spave for collecting data as each table row is processed 
+* The array grows as items are added during the loop
+
+4. Looping through each row
+
+`for($i=1; $i -lt $trs.Length; $i++){`
+
+* Starts at index 1 instead of 0 to skip the header row 
+   * The first row (index 0) normally has headers like "Class Code" and "Instrcutor"
+* Continues while $i is less than the total number of rows 
+* Increments $i by one after each iteration to move to the next row
+
+5. 
