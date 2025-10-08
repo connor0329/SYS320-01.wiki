@@ -117,3 +117,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 **7. Building Custom Objects**
 
 
+<img width="527" height="142" alt="image" src="https://github.com/user-attachments/assets/2a306ab8-6c93-40f2-bd45-28500a17487a" />
+
+
+* `[PSCustomObject]`
