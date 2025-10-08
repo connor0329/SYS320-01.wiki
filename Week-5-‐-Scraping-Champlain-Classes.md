@@ -59,3 +59,6 @@
 The `gatherClasses.ps1` extracts structured data from an HTML table on a web page and organize it into a PowerShell object that can be easily manipulated and queried. This script scrapes course information from a college course listing webpage and returns it as a collection of custom objects
 
 1. `$page = Invoke-WebRequest -TimeoutSec 2 http://10.0.17.19/Courses2025FA.html`
+
+* Uses `Invoke-WebRequest`, Powershell's built 
+
