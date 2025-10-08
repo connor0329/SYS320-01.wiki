@@ -68,3 +68,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 
 2. `$trs = $page.ParsedHtml.body.getElementsByTagName("tr")`
 
+* `ParsedHtml` property gives access to the Document Object Model (DOM) structure 
+* `.body` accesses the body element containing all visible webpage content 
+* `getElementsByTageName("tr")` is a DOM method that locates every table row ("tr") element in the HTML
+   * Returns and array-like collection of all table rows that is stored in the `$trs` variable
