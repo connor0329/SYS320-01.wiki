@@ -102,5 +102,18 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * Accesses one specific table row using `$trs[$i]`, where `$i` represents the current loop position
 * Calls `getElementsByTageName("td")`to retrieve all table data cells within that row 
    * Each cell contains one piece of information like class code, title, or instructor name
-* Stores the collection of cells in $tds, which you can accessed by index
+* Stores the collection of cells in `$tds`, which you can accessed by index
 * Creates a structured way to access individual pieces of data from the current row 
+
+**6. Handling the Time Field**
+
+`$Times = $tds[5].innerText.Split("-")`
+
+* The time field has both the start and ending times in a single cell, Ex: "9:00-10:50"
+* `innerText` property extracts only the visible text, removing any HTML tags
+* 'Split("-")' method breaks the string into an array with the hyphen (-) as the seperator
+* After splitting, `Times[0]` hold the start time and `Times[1]` holds the end time 
+
+**7. Building Custom Objects**
+
+
