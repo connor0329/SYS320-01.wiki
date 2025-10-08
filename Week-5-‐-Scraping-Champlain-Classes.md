@@ -60,5 +60,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 
 1. `$page = Invoke-WebRequest -TimeoutSec 2 http://10.0.17.19/Courses2025FA.html`
 
-* Uses `Invoke-WebRequest`, Powershell's built 
+* Uses `Invoke-WebRequest`, Powershell's cmdlet for making HTTP request
+   * Opens a web browser and loads the page, but captures the HTML code and metadata instead of actually displaying it 
+* The `-TimeoutSec 2` param sets a maximum wait time of two seconds for the server to respond 
 
