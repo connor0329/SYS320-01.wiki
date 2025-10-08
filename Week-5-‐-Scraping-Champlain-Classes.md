@@ -72,3 +72,4 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * `.body` accesses the body element containing all visible webpage content 
 * `getElementsByTageName("tr")` is a DOM method that locates every table row ("tr") element in the HTML
    * Returns and array-like collection of all table rows that is stored in the `$trs` variable
+* The parsed structure allows you to navigate the HTML like a tree of elements instead of working with raw text
