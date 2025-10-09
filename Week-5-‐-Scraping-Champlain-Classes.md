@@ -113,6 +113,7 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * `innerText` property extracts only the visible text, removing any HTML tags
 * 'Split("-")' method breaks the string into an array with the hyphen (-) as the seperator
 * After splitting, `Times[0]` hold the start time and `Times[1]` holds the end time 
+* Index 5, in `$tds[5]` is the column (cell) that contains the start and end time
 
 **7. Building Custom Objects**
 
@@ -120,4 +121,14 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 <img width="527" height="142" alt="image" src="https://github.com/user-attachments/assets/2a306ab8-6c93-40f2-bd45-28500a17487a" />
 
 
-* `[PSCustomObject]`
+* `[PSCustomObject]` creates an object that is used for data representation
+* `@{}` defines a hashtable where each key-value pair represents a property name and its value 
+   * Specific indexes access specific columns in the HTML table (`$tds[0]` is the first column containing the class code
+* `innerText` extracts the visible text 
+* The += operator appends each newly created object to the $FullTable array
+* This process repeats for each row, eventually building a complete structured dataset
+
+**8. Understanding the Index Mapping**
+
+
+* 
