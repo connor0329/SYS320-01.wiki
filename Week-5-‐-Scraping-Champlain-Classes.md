@@ -184,4 +184,13 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 
 * Creates a new empty array to store full day names for the current course
 * This happens inside the loop so each course gets its own `$Days` array
+* The array will hold strings like "Monday", "Tuesday", ect.
+* This array gets rebuilt from scratch for each course 
+
+**5. Pattern Matching for Monday, Wednesday, Thursday, and Friday**
+
+`if($FullTable[$i].Days -ilike "M"{ $Days += "Mondays"c})`
+
+* Accessing the current course using `$FullTable[$i]`, where `$i` is the loop position
+* 
 
