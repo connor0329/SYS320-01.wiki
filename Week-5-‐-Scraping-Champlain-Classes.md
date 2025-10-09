@@ -261,7 +261,15 @@ This script finds all courses that meet on Monday in a specific location (JOYC 3
    * "Time Start" appears first, followed by "Time End", then "Class Code"
 
 
-### [](#)
+### [Furkan.ps1 Part 3(1)](#5-Make-a-list-of-all-the-instructors-that-teach-at-least-1-course in one of the courses: SYS, NET, SEC, FOR, CSI, DAT. Sort by name and make it unique)
+
+**What it does**
+
+This script identifies and prints out all instructors teaching courses in specific IT or Computer Science related departments (SYS,NET,FOR,CSI,DAT) 
+
+**1. Filtering with Multiple OR Conditions**
+
+
 
 
 
