@@ -216,4 +216,4 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 * The course object is modified in place instead of making a new object
 
 
-### [Furkan](#3. List all the classes of the instructor Furkan Paligu)
+### [Furkan.ps1 Part 1](#3-List-all-the-classes-of-the-instructor-Furkan-Paligu)
