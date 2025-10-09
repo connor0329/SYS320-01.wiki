@@ -137,3 +137,6 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 <img width="712" height="250" alt="image" src="https://github.com/user-attachments/assets/4a9e9611-8aea-4d5c-bf09-8fbe59bfea1a" />
 
 * As you can see in this image when I hover over the first element in the table row, it highlights the Class code column, which corresponding's index would then be 0
+
+
+### [](#)
