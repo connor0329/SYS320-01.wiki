@@ -130,5 +130,10 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 
 **8. Understanding the Index Mapping**
 
+<img width="254" height="112" alt="image" src="https://github.com/user-attachments/assets/3f47d303-d458-48cc-a59c-29ff5fd3c503" />
 
-* 
+* Index numbers (0,1,4,5,6,9) directly correspond to column positions in the HTML table
+
+<img width="712" height="250" alt="image" src="https://github.com/user-attachments/assets/4a9e9611-8aea-4d5c-bf09-8fbe59bfea1a" />
+
+* As you can see in this image when I hover over the first element in the table row, it highlights the 
