@@ -144,28 +144,21 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * When another script dot-sources this file and calls `gatherClasses()`, they will receive the array of course objects
 
 
-### [daysTranslator.ps1](#2-Lets-improve-on-it-Days-property-does-not-seem-very-standard-We-can-turn-it-to-an-array-by-a-translator-function)
+### [daysTranslator()](#2-Lets-improve-on-it-Days-property-does-not-seem-very-standard-We-can-turn-it-to-an-array-by-a-translator-function)
 
 **What it does**
 
 The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F") into full readable day names.
 
-**1. Dot Sourcing**
 
-`. .\gatherClassesps1`
-
-* This loads and executes the `gatherClasses.ps1` script into the current scope making its functions available
-   * Without this line, `daysTranslator` function wouldn't be cable to call `gatherClasses()`
-* The `.\` prefix means both scripts must be in the same folder
-
-**2. Function Definition with Parameter**
+**1. Function Definition with Parameter**
 
 `function daysTranslator($FullTable)`
 
 * Defines a function named `daysTranslator` that accepts one parameter
    * `$FullTable` is the parameter that will receive the array of course objects
 
-**3. The Main Processing Loop**
+**2. The Main Processing Loop**
 
 `for($i=0; $i -lt $FullTable.Length; $i++)`
 
@@ -175,7 +168,7 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
    * Increments $i after each iteration to move to next course
 * This loop allows to modify each course's day info individually
 
-**4. Initializing the Days Array**
+**3. Initializing the Days Array**
 
 `$Days = @()`
 
@@ -184,7 +177,7 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 * The array will hold strings like "Monday", "Tuesday", ect.
 * This array gets rebuilt from scratch for each course 
 
-**5. Pattern Matching for Monday, Wednesday, Thursday, and Friday**
+**4. Pattern Matching for Monday, Wednesday, Thursday, and Friday**
 
 `if($FullTable[$i].Days -ilike "M"{ $Days += "Mondays"c})`
 
@@ -194,7 +187,7 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 * Checks if the `Days` string contains the letter "M"
    * If a match is found, appends the string "Monday" to the `$Days` array using the `+=` operator
 
-**6. Pattern Matching for Tuesday**
+**5. Pattern Matching for Tuesday**
 
 `if($FullTable[$i].days -ilike "*[T,W,F]*"){ $Days += "Tuesday" }`
 
@@ -204,7 +197,7 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
    * The pattern reads as: "matches if T is followed by W, F, or another T"
    * Any pattern excluding "TH" would indicate Tuesday
 
-**7. Replacing the Abbreviated Days**
+**6. Replacing the Abbreviated Days**
 
 `$FullTable[$i].Days = $Days`
 
@@ -223,4 +216,13 @@ The `Furkan.ps1` script uses script integration and data filtering techniques in
 
 `$FullTable | Select-Object "Class Code", Instructor, Location, Days, "Time Start, "Time End" |`
 
-* `$FullTable` has the complete dataset 
+* `$FullTable` has the complete dataset returned from the daysTranslator function with all course information
+* `Select-Object` narrows down which properties (columns) you want to display
+   * Property names with spaces (like "Class Code", "Time Start", and "Time End") must be enclosed with quotes ""
+   * Single word properties (like Instructor, Location, Days) don't require quotes
+* This operation creates a new set of objects that contain only these specified properties
+
+**2. Filtering with Where-Object**
+
+``
+
