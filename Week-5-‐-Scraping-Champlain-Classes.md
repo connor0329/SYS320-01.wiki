@@ -11,10 +11,7 @@
 
 ### 2. Lets improve on it. Days property does not seem very standard. We can turn it to an array by a translator function
 
-<img width="652" height="405" alt="image" src="https://github.com/user-attachments/assets/b4c0e047-c44c-497a-848a-69d279cd1a13" />
-
-
-<img width="443" height="586" alt="image" src="https://github.com/user-attachments/assets/5880d5c8-bc03-45ad-b055-ac684c387a9b" />
+<img width="334" height="263" alt="image" src="https://github.com/user-attachments/assets/597b6d97-06ff-47e6-94b7-1e832a18c515" />
 
 
 ### 3. List all the classes of the instructor Furkan Paligu
