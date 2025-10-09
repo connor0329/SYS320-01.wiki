@@ -139,4 +139,4 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 * As you can see in this image when I hover over the first element in the table row, it highlights the Class code column, which corresponding's index would then be 0
 
 
-### [](#)
+### [daysTranslator.ps1](#2-Lets-improve-on-it-Days-property-does-not-seem-very-standard-We-can-turn-it-to-an-array-by-a-translator-function)
