@@ -217,3 +217,13 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 
 
 ### [Furkan.ps1 Part 1](#3-List-all-the-classes-of-the-instructor-Furkan-Paligu)
+
+**What it does**
+
+The `Furkan.ps1` script uses script integration and data filtering techniques in PowerShell. It applies specific filtering to extract only courses taught by a particular professor, "Furkan Paligu"
+
+**1. Building the Data Pipeline with Select-Object**
+
+`$FullTable | Select-Object "Class Code", Instructor, Location, Days, "Time Start, "Time End" |`
+
+* `$FullTable` has the complete dataset 
