@@ -236,5 +236,32 @@ The `Furkan.ps1` script uses script integration and data filtering techniques in
 
 **What it does**
 
+This script finds all courses that meet on Monday in a specific location (JOYC 310), then presents them in a time ordered format showing when each class starts and ends along with the course code
+
+**1. Multi Condition Filtering with Where-Object**
+
+* This `Where-Object` script block contains two separate conditions combined with the `-and` operator
+   * The first condition `{$_.Location -ilike "JOYC 310"}` checks if the course's location matches the building and room number
+   * The second condition `{$_.days -ilike "Monday"}` examines whether the `Days` property contains "Monday"
+   * The `-and` operator makes sure both conditions to be true for a course to pass through the filter
+
+**2. Sorting the Results**
+
+`Sort-Object "Time Start" |`
+
+* After filtering, we have our target courses, but they're in whatever order they happened to appear in the original data
+* Were sorting by "Time-Start" using `Sort-Object` 
+   * This arranges courses chronologically, showing the earliest class first and last class, last 
+
+**Selecting the Final Output Columns**
+
+`Select-Object "Time Start", "Time End", "Class Code"`
+
+* This final `Select-Object` determines exactly which properties appears in the output
+   * "Time Start" appears first, followed by "Time End", then "Class Code"
+
+
+### [](#)
+
 
 
