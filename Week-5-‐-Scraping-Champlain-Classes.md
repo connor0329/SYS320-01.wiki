@@ -192,5 +192,15 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 `if($FullTable[$i].Days -ilike "M"{ $Days += "Mondays"c})`
 
 * Accessing the current course using `$FullTable[$i]`, where `$i` is the loop position
+* Gets the `Days` property, which contains abbreviations like "M,W,F" 
+   * Pulls the `Days` property from the `pscustomtable` in the `gatherClasses()` function
+* Checks if the `Days` string contains the letter "M"
+   * If a match is found, appends the string "Monday" to the `$Days` array using the `+=` operator
+
+**6. Pattern Matching for Tuesday**
+
+`if($FullTable[$i].days -ilike "*[T,W,F]*"){ $Days += "Tuesday" }`
+
+* Handles the edge case where "T" appears alone without being followed by other characters
 * 
 
