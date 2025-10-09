@@ -269,6 +269,11 @@ This script identifies and prints out all instructors teaching courses in specif
 
 **1. Filtering with Multiple OR Conditions**
 
+<img width="590" height="100" alt="image" src="https://github.com/user-attachments/assets/797b0dd5-bcd9-41f7-8709-f7aaccf90949" />
+
+
+* This `Where-Object` contains six separate conditions joined by `-or` operators
+   * Any matching single condition is good enough for an object to pass through
 
 
 
