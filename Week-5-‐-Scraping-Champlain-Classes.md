@@ -202,5 +202,18 @@ The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F"
 `if($FullTable[$i].days -ilike "*[T,W,F]*"){ $Days += "Tuesday" }`
 
 * Handles the edge case where "T" appears alone without being followed by other characters
-* 
+* The asterisks `*` are wildcards that match any characters
+* The brakcets `[T,W,F]` create a character class matching any single charcater inside 
+   * The pattern reads as: "matches if T is followed by W, F, or another T"
+   * Any pattern excluding "TH" would indicate Tuesday
 
+**7. Replacing the Abbreviated Days**
+
+`$FullTable[$i].Days = $Days`
+
+* Takes the `$Days` array you built and assigns and replaces it directly to the Days property of the current course object
+   * Overwrites the original abbreviated value (like "MWF")
+* The course object is modified in place instead of making a new object
+
+
+### [](#)
