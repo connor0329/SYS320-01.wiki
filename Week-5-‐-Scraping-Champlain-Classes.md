@@ -224,5 +224,17 @@ The `Furkan.ps1` script uses script integration and data filtering techniques in
 
 **2. Filtering with Where-Object**
 
-``
+`Where-Object { $_.Instructor -eq "Furkan Paligu" }`
+
+* `Where-Object` is PowerShell's filtering cmdlet that evaluates each object against a condition
+* The dot notation `$_.Instructor` accesses the Instructor property of the current object
+* Only objects where the Instructor property equals "Furkan Paligu" pass through this filter
+* The result is the filtered collection containing only courses taught by the specific instructor
+
+
+### [Furkan.ps1 Part 2](#4-List-all-the-classes-of-JOYC-310-on-Mondays-only-display-Class-Code-and-Times-Sort-by-Start-Time)
+
+**What it does**
+
+
 
