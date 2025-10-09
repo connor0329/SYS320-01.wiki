@@ -138,5 +138,50 @@ The `gatherClasses.ps1` extracts structured data from an HTML table on a web pag
 
 * As you can see in this image when I hover over the first element in the table row, it highlights the Class code column, which corresponding's index would then be 0
 
+**Returning the Results**
+
+`return $FullTable`
+
+* After processing every row, returns the complete $FullTable array
+* Makes the collected data available to whatever code happens to call this function
+* When another script dot-sources this file and calls `gatherClasses()`, they will receive the array of course objects
+
 
 ### [daysTranslator.ps1](#2-Lets-improve-on-it-Days-property-does-not-seem-very-standard-We-can-turn-it-to-an-array-by-a-translator-function)
+
+**What it does**
+
+The `daysTranslator.ps1` script transforms abbreviated day codes (like "M, W, F") into full readable day names.
+
+**1. Dot Sourcing**
+
+`. .\gatherClassesps1`
+
+* This loads and executes the `gatherClasses.ps1` script into the current scope making its functions available
+   * Without this line, `daysTranslator` function wouldn't be cable to call `gatherClasses()`
+* The `.\` prefix means both scripts must be in the same folder
+
+**2. Function Definition with Parameter**
+
+`function daysTranslator($FullTable)`
+
+* Defines a function named `daysTranslator` that accepts one parameter
+   * `$FullTable` is the parameter that will receive the array of course objects
+
+**3. The Main Processing Loop**
+
+`for($i=0; $i -lt $FullTable.Length; $i++)`
+
+* Iterates through every course object in the `$FullTable` array
+* Starts at index 0 because were working with data objects, not an HTML table with headers, unlike the first script (`gatherClasses()`)
+   * Continues while $i is less than the total number of items in the array
+   * Increments $i after each iteration to move to next course
+* This loop allows to modify each course's day info individually
+
+**4. Initializing the Days Array**
+
+`$Days = @()`
+
+* Creates a new empty array to store full day names for the current course
+* This happens inside the loop so each course gets its own `$Days` array
+
