@@ -274,7 +274,28 @@ This script identifies and prints out all instructors teaching courses in specif
 
 * This `Where-Object` contains six separate conditions joined by `-or` operators
    * Any matching single condition is good enough for an object to pass through
+* Each condition follows the same pattern, it accesses the "Class Code" property of the current course object using `$_."Class Code"`
+   * The wildcard asterisk (`*`) is important because it matches any charcater that follow "SYS" (EX: SYS 328-01, SYS 401-02, ect.)
 
+**2. Extracting Only the Instructor Property**
+
+`Select-Object "Instructor" |`
+
+* At this point in the pipeline each course still contains all of its properties (Class,Code,Location,Days,Time Start,Time End,Instructor)
+* Creates a set of new objects that contain only the `Instructor` property
+
+**Removing Duplicates with Sort-Object -Unique**
+
+`Sort-Object "Instructor" -Unique`
+
+* Serves two purposes here, alphabetically organizes the instructor names and eliminates duplicates
+* The `-Unique` parameter is the key feature, tells PowerShell to keep only the first occurrence of each distinct value
+
+**3. Storing and Displaying the Result**
+
+`$ITSInstructors`
+
+* The entire pipelines output is stored int the variable `$ITSInstructors`
 
 
 
