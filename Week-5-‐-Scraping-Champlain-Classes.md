@@ -298,4 +298,7 @@ This script identifies and prints out all instructors teaching courses in specif
 * The entire pipelines output is stored int the variable `$ITSInstructors`
 
 
+### [Furkan.ps1 Part 3(2)](#6-Group-all-the-instructors-by-the-number-of-classes-they-are-teaching-sort-by-the-number-of-classes-they-are-teaching)
+
+
 
