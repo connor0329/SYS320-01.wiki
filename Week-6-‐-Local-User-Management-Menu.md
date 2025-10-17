@@ -12,4 +12,4 @@
 
 # Breakdown of Code 
 
-### [checkUser](#1-Create-a-function-called-checkUser-in-Users.ps1-that)
+### [checkUser](#1-Create-a-function-called-checkUser-in-Users-ps1-that)
