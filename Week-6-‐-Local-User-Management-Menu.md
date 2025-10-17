@@ -8,7 +8,7 @@
 <img width="385" height="129" alt="image" src="https://github.com/user-attachments/assets/3a3923cd-4411-4d9f-b734-de7ae0464682" />
 
 
-### 1A. Check the given username with check
+### 1A. Check the given username with `checkUser`
 
 
 
