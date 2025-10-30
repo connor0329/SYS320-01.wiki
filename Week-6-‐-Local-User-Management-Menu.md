@@ -16,7 +16,7 @@
 <img width="513" height="119" alt="image" src="https://github.com/user-attachments/assets/e0bc5c5e-fe6f-48a7-90d9-81c77a8bca6e" />
 
 
-### 2. Create a function called `checkPassword` in `String-Helper` that:
+### 2. Create a function called `checkPassword` in `String-Helper.ps1` that:
 
 - Checks if the given string is at least 6 characters
 - Checks if the given string contains at least 1 special character
@@ -75,3 +75,6 @@ This validation check prevents the creation of duplicate user accounts by verify
    * The `checkUser` function returns `$true` if a user with that name exists on the system or $false if no user is found
    * If the function returns $true (user exists) the if statement runs; if it's $false (user doesn't exist) the if statement is skipped and execution continues to the password validation
 * The `continue` statement skips the remaining code and jumps back to the beginning of the loop, which prompts the user to enter their `$name` (username) again
+
+
+### [`checkPassword`](#2-Create-a-function-called-checkPassword-in-String-Helper.ps1-that)
