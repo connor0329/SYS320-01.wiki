@@ -77,4 +77,4 @@ This validation check prevents the creation of duplicate user accounts by verify
 * The `continue` statement skips the remaining code and jumps back to the beginning of the loop, which prompts the user to enter their `$name` (username) again
 
 
-### [`checkPassword`](#2-create-a-function-called-checkpassword-in-string-helperps1-that)
+### [`checkPassword`](#2-Create-a-function-called-checkPassword-in-StringHelper.ps1-that)
