@@ -53,4 +53,4 @@ The checkUser function is used to determine wether a specific user exists on the
 * The `if` statement evaluates `$getUser`, where any value evaluates to `$true` or empty evaluates to `$false` 
    * When a matching user was found, the function will return $true an exit, while if no matches are found, the `else` block returns `$false`
 
-[Implementing `checkUser`](#1A-Check-the-given-username-with-checkUser-that)
+### [Implementing `checkUser`](#1A-Check-the-given-username-with-checkUser-that)
