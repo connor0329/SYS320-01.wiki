@@ -22,3 +22,17 @@
 # Breakdown of Code 
 
 ### [`function checkUser`](#1-Create-a-function-called-checkUser-in-Users.ps1-that)
+
+**What it does**
+
+The checkUser function is used to determine wether a specific user exists on the local Windows system being used. It returns a simple boolean value ($true or $false) 
+
+**1. Function Definition and Parameter**
+
+`function checkUser($name){`
+
+* The function takes a parameter `$name`, which represent the username to check
+* The $name parameter is defined as such below:
+
+<img width="442" height="64" alt="image" src="https://github.com/user-attachments/assets/bdafa015-14e1-4478-8cbf-d624d28ee0a6" />
+ 
