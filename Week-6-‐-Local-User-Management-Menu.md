@@ -54,3 +54,16 @@ The checkUser function is used to determine wether a specific user exists on the
    * When a matching user was found, the function will return $true an exit, while if no matches are found, the `else` block returns `$false`
 
 ### [Implementing `checkUser`](#1A-Check-the-given-username-with-checkUser-that)
+
+**What it Does**
+
+This validation check prevents the creation of duplicate user accounts by verifying whether a username already exists in the system
+
+**1. The Validation Statement**
+
+<img width="216" height="50" alt="image" src="https://github.com/user-attachments/assets/8a9cb7e8-f908-4904-8247-6f1205863118" />
+
+* The `if` statement calls the `checkUser` function passing the `$name` variable that was taken from the user's input
+   * The `checkUser` function returns `$true` if a user with that name exists on the system or $false if no user is found
+   * If the function returns $true (user exists) the if statement runs; if it's $false (user doesn't exist) the if statement is skipped and execution continues to the password validation
+* The `continue` statement skips the remaining code and jumps back to the beginning of the loop, which prompts the user to enter their `$name` (username) again
