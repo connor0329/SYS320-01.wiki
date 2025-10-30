@@ -46,7 +46,7 @@ The checkUser function is used to determine wether a specific user exists on the
    * The output is then filtered using `Where-Object` with a condition to be met, `$_.name -ilike $name`
    * The `$_.name` expression accesses the **name** property of the user account objects returned by `Get-LocalUser`, while `-ilike $name` is a comparison against the functions parameter `$name`
 
-**Evaluating if the User Exists**
+**3. Evaluating if the User Exists**
 
 <img width="120" height="83" alt="image" src="https://github.com/user-attachments/assets/ec6d1c99-3e6b-4196-a97d-f55fe19a6b72" />
 
