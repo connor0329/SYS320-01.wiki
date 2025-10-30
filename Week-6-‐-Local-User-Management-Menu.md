@@ -78,3 +78,19 @@ This validation check prevents the creation of duplicate user accounts by verify
 
 
 ### [`checkPassword`](#2-Create-a-function-called-checkPassword-in-StringHelper.ps1-that)
+
+**What it Does**
+
+The `checkPassword` function validates that the user-give password meets minimum security requirements before allowing for account creation
+
+**1. Function Definition and Parameter**
+
+`function checkPassword($password)`
+
+* The function accepts one parameter `$password`, which is a SecureString object
+* The password comes from `Read-Host -AsSecureString` which encrypts the input in memory
+
+<img width="496" height="66" alt="image" src="https://github.com/user-attachments/assets/359495ec-02c5-4033-b66a-8d3eb9a01bf1" />
+
+
+**2. ** 
