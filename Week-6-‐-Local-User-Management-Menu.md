@@ -16,6 +16,14 @@
 <img width="513" height="119" alt="image" src="https://github.com/user-attachments/assets/e0bc5c5e-fe6f-48a7-90d9-81c77a8bca6e" />
 
 
+### 2. Create a function called `checkPassword` in `String-Helper` that:
+
+- Checks if the given string is at least 6 characters
+- Checks if the given string contains at least 1 special character
+- If the given string does not satisfy conditions, returns false
+- If the given string satisfies the conditions, returns true
+
+<img width="614" height="138" alt="image" src="https://github.com/user-attachments/assets/6d042a15-93fa-4a1c-98a5-8c7c0d825b98" />
 
 
 
