@@ -16,7 +16,7 @@
 <img width="513" height="119" alt="image" src="https://github.com/user-attachments/assets/e0bc5c5e-fe6f-48a7-90d9-81c77a8bca6e" />
 
 
-### 2. Create a function called `checkPassword` in `StringHelper.ps1` that:
+### 2. Create a function called `checkPassword` in `StringHelper.ps1` that
 
 - Checks if the given string is at least 6 characters
 - Checks if the given string contains at least 1 special character
