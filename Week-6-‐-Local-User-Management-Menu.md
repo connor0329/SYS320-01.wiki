@@ -1,6 +1,6 @@
 # Lab
 
-### 1. Create a function called `checkUser` in Users.ps1 that:
+### 1. Create a function called `checkUser` in `Users.ps1` that:
 
 - Checks if User exists
 - If user exists return true, if user doesn't exist return false
@@ -32,7 +32,9 @@ The checkUser function is used to determine wether a specific user exists on the
 `function checkUser($name){`
 
 * The function takes a parameter `$name`, which represent the username to check
-* The $name parameter is defined as such below:
+* The $name parameter is defined in `main-1.ps1` as such below:
 
 <img width="442" height="64" alt="image" src="https://github.com/user-attachments/assets/bdafa015-14e1-4478-8cbf-d624d28ee0a6" />
+
+   * `Users.ps1` dot sources, `main-1.ps1` to call the $name variable defined in `Users.ps1`
  
