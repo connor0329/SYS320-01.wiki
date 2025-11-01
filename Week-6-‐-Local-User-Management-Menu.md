@@ -111,5 +111,6 @@ The `checkPassword` function validates that the user-give password meets minimum
 
 **Handling Validation Failure**
 
+<img width="605" height="134" alt="image" src="https://github.com/user-attachments/assets/4ae86416-2ec8-47bf-988d-4e66cf601371" />
 
 
