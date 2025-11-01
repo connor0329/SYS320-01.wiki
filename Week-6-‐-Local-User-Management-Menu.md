@@ -109,8 +109,12 @@ The `checkPassword` function validates that the user-give password meets minimum
 * `$plainPassword -match "[a-zA-Z]"` checks for at least one letter (uppercase or lowercase) that includes all letter from a-z and A-Z
 * `$plainPassword -match "[^a-zA-Z0-9]"` searches for special characters by using the `^` inside brackets to means "NOT". so this pattern matches anything that isn't a letter or number (symbols like !,@,#,$,ect.)
 
-**Handling Validation Failure**
+**4. Handling Validation Failure**
 
 <img width="605" height="134" alt="image" src="https://github.com/user-attachments/assets/4ae86416-2ec8-47bf-988d-4e66cf601371" />
 
+* If any single requirement fails (password too short, missing numbers, missing letters, or missing special characters), the entire condition evaluates to `$false` and the `else` block executes
+
+
+### [](#)
 
