@@ -101,4 +101,5 @@ The `checkPassword` function validates that the user-give password meets minimum
 
 **3. Validating Password Requirements**
 
-<img width="301" height="78" alt="image" src="https://github.com/user-attachments/assets/3a4cf3a7-bb56-4d14-b836-dd203fcfb1b3" />
+<img width="301" height="78" alt="image" src="https://github.com/user-attachments/assets/b95c1903-b708-4321-9cf3-115d4db5dd0b" />
+
