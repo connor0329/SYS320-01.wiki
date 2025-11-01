@@ -34,9 +34,13 @@
 
 ### 3. Change the selected line so that the 90 days should be taken from the user
 
+**Before**
+
 <img width="522" height="116" alt="image" src="https://github.com/user-attachments/assets/8c559baa-b4a2-4d13-9dad-d759700f4dd9" />
 
+**After**
 
+<img width="518" height="94" alt="image" src="https://github.com/user-attachments/assets/92bb3916-59c4-4b5c-a8c9-e1c4aebe8d40" />
 
 # Breakdown of Code 
 
