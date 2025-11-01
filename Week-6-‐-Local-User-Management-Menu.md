@@ -151,6 +151,22 @@ This validation check makes sure the password meets the system's security requir
 
 This modification transforms the log query functions from using a hardcoded 90 day loopback period to accepting user-given days
 
-**The Original Hardcoded Approach**
+**The Original Hardcoded Approach:**
 
-`$userLogins = getLonInAndOffs 90`
+`$userLogins = getLogInAndOffs 90`
+
+* The original code passed the number `90` directly to the `getLogInAndOffs` function, meaning every search would look back exactly 90 days regardless of user needs
+
+**1. The Fixed User Input Approach**
+
+`$numberDays = Read-Host -Prompt "Number of Days for User Logs"`
+
+* `Read-Host` pauses the script execution and displays the prompt text, waiting for the user to type a value before continuing
+* Whatever the user types is captured as string and stored in the `$numberDays` variable to be passed to the `getLogInAndOffs` function
+
+**2. Passing the User-Defined Value**
+
+`$userLogins = getLogInAndOffs $numberDays`
+
+* Instead of passing the hardcoded `90`, this line now passes the `$numberDays` variable containing whatever the user entered
+* The `getLogInAndOffs` function receives this value through its `$timesBack` parameter
