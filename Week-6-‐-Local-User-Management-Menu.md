@@ -29,7 +29,7 @@
 
 # Breakdown of Code 
 
-### [`function checkUser`](#1-Create-a-function-called-checkUser-in-Users.ps1-that)
+### [`function checkUser`](#1-create-a-function-called-checkuser-in-usersps1-that)
 
 **What it does**
 
