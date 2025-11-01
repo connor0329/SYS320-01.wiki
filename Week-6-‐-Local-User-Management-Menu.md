@@ -34,6 +34,14 @@
 
 ### 3. Change the selected line so that the 90 days should be taken from the user
 
+
+### 4. Create another choice "List at Risk Users" that:
+
+- Lists all the users with more than 10 failed logins in the last <User Given> days
+
+<img width="565" height="100" alt="image" src="https://github.com/user-attachments/assets/385ab9b8-9f17-45e2-a159-861e25c99e5c" />
+
+
 **Before**
 
 <img width="522" height="116" alt="image" src="https://github.com/user-attachments/assets/8c559baa-b4a2-4d13-9dad-d759700f4dd9" />
