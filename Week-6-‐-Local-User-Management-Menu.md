@@ -103,3 +103,8 @@ The `checkPassword` function validates that the user-give password meets minimum
 
 <img width="301" height="78" alt="image" src="https://github.com/user-attachments/assets/b95c1903-b708-4321-9cf3-115d4db5dd0b" />
 
+* The `if` statement combines four separate requirements using the `-and` operator, meaning ALL conditions must be true for the expression to be true
+* `$plainPassword.Length -ge 6` checks that the user given password has at least 6 characters using the `ge` (greater than or equal) operator
+* `$plainPassword -match "[0-9]"` uses regex pattern matching to verify the password contains at least one digit (0-9), where the `-match` operator returns true if the pattern is found
+* `$plain`
+
