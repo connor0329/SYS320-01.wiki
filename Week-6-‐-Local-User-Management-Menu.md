@@ -101,10 +101,15 @@ The `checkPassword` function validates that the user-give password meets minimum
 
 **3. Validating Password Requirements**
 
-<img width="301" height="78" alt="image" src="https://github.com/user-attachments/assets/b95c1903-b708-4321-9cf3-115d4db5dd0b" />
+<img width="610" height="137" alt="image" src="https://github.com/user-attachments/assets/10aca737-2819-4f8b-8a9b-b4542d55a994" />
 
 * The `if` statement combines four separate requirements using the `-and` operator, meaning ALL conditions must be true for the expression to be true
 * `$plainPassword.Length -ge 6` checks that the user given password has at least 6 characters using the `ge` (greater than or equal) operator
 * `$plainPassword -match "[0-9]"` uses regex pattern matching to verify the password contains at least one digit (0-9), where the `-match` operator returns true if the pattern is found
-* `$plain`
+* `$plainPassword -match "[a-zA-Z]"` checks for at least one letter (uppercase or lowercase) that includes all letter from a-z and A-Z
+* `$plainPassword -match "[^a-zA-Z0-9]"` searches for special characters by using the `^` inside brackets to means "NOT". so this pattern matches anything that isn't a letter or number (symbols like !,@,#,$,ect.)
+
+**Handling Validation Failure**
+
+
 
