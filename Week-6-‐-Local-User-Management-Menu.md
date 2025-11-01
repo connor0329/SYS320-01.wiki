@@ -142,3 +142,11 @@ This validation check makes sure the password meets the system's security requir
 
 
 ### [User Given Days](#3-change-the-selected-line-so-that-the-90-days-should-be-taken-from-the-user)
+
+**What it Does**
+
+This modification transforms the log query functions from using a hardcoded 90 day loopback period to accepting user-given days
+
+**The Original Hardcoded Approach**
+
+`$userLogins = getLonInAndOffs 90`
