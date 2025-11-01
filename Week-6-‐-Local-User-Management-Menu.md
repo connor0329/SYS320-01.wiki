@@ -32,6 +32,12 @@
 - If true is returned, continue with the rest of the function
 
 
+### 3. Change the selected line so that the 90 days should be taken from the user
+
+<img width="522" height="116" alt="image" src="https://github.com/user-attachments/assets/8c559baa-b4a2-4d13-9dad-d759700f4dd9" />
+
+
+
 # Breakdown of Code 
 
 ### [`function checkUser`](#1-create-a-function-called-checkuser-in-usersps1-that)
@@ -133,3 +139,6 @@ This validation check makes sure the password meets the system's security requir
 
 * The `if` statement uses the `-not` operator applied to the result of `checkPassword $password`, making the condition `$true` when the password is invalid rather than valid
 * By using the `-not` operator the logic reads as "if the password is NOT valid"   when `checkPassword` returns `$false` (invalid password) `-not $false` become `$true` executing the code within the `if` statement
+
+
+### [User Given Days](#3-change-the-selected-line-so-that-the-90-days-should-be-taken-from-the-user)
