@@ -26,6 +26,11 @@
 <img width="614" height="138" alt="image" src="https://github.com/user-attachments/assets/6d042a15-93fa-4a1c-98a5-8c7c0d825b98" />
 
 
+### 2A. Check the given password with your `checkPassword` function
+
+- If false is returned, do not continue and inform the user
+- If true is returned, continue with the rest of the function
+
 
 # Breakdown of Code 
 
@@ -116,5 +121,5 @@ The `checkPassword` function validates that the user-give password meets minimum
 * If any single requirement fails (password too short, missing numbers, missing letters, or missing special characters), the entire condition evaluates to `$false` and the `else` block executes
 
 
-### [](#)
+### [Implementing `checkPassword`](#2A-check-the-given-password-with-your-checkpassword-function)
 
