@@ -181,3 +181,33 @@ This modification transforms the log query functions from using a hardcoded 90 d
 
 
 ### [List at Risk Users](#4-create-another-choice-list-at-risk-users-that)
+
+**What it Does**
+
+Option 9, list at risk users, provides a security monitor that identifies potentially compromised or targeted user accounts by detecting patterns of failed login attempts
+
+**1. Capturing the Time Range**
+
+`$numberDays1 = Read-Host -Prompt "Number of Days for User Logs"`
+
+* This is broken down in the above breakdown for "User Given Days"
+
+
+**2.Retrieving Failed Login Data**
+
+`$failedLogins = getFailedLogins $numberDays1 | Group-Object -Property User | Where-Object { $_.Count -gt 10 }`
+
+* `getFailedLogins $numberDays1` calls a function from `Event-Logs.ps1` that queries the Window Security event log for "Event ID 4265" (failed login attempts) within the specified time range
+   * It returns an array of custom objects where each object represent one failed login event with properties like Time, User, and Event 
+* The pipe operator sends these failed login event to `Group-Object -Property User`, which organizes all events by the `User` property 
+   * This creates grouped objects where each group represents represents one unique user and contains a Count property that shows how many failed logins that user had
+* `Where-Object { $_.Count -gt 10 }` filters the grouped results to keep only the users whose Count property is greater than 10
+
+
+**Displaying the Results**
+
+`Write-Host ($failedLogins | Select-Object Name, Count | Format-Table | Out-String)`
+
+* `Select-Object Name, Count` narrows the output to just two properties, the username (`Name`), and the number of failed logins (`Count`)
+* `Format-Table` arranges the results in a column table format with headers 
+* `Out-String` converts the formatted table into a single string object, which is needed because `Write-Host` expects string input and without this conversion the table formatting wouldn't display proper;ly
