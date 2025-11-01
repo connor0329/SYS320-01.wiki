@@ -123,3 +123,11 @@ The `checkPassword` function validates that the user-give password meets minimum
 
 ### [Implementing `checkPassword`](#2A-check-the-given-password-with-your-checkpassword-function)
 
+**What it Does**
+
+This validation check makes sure the password meets the system's security requirements by calling the `checkPassword` function and blocking account creation if the password is too weak
+
+**1. The Validation Statement**
+
+<img width="244" height="63" alt="image" src="https://github.com/user-attachments/assets/ab6a4f09-309a-4bb1-8a4d-31339462c0b7" />
+
