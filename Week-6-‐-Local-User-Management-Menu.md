@@ -178,3 +178,6 @@ This modification transforms the log query functions from using a hardcoded 90 d
 
 * Instead of passing the hardcoded `90`, this line now passes the `$numberDays` variable containing whatever the user entered
 * The `getLogInAndOffs` function receives this value through its `$timesBack` parameter
+
+
+### [List at Risk Users](#4-create-another-choice-list-at-risk-users-that)
