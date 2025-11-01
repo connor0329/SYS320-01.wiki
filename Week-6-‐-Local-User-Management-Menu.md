@@ -131,3 +131,5 @@ This validation check makes sure the password meets the system's security requir
 
 <img width="244" height="63" alt="image" src="https://github.com/user-attachments/assets/ab6a4f09-309a-4bb1-8a4d-31339462c0b7" />
 
+* The `if` statement uses the `-not` operator applied to the result of `checkPassword $password`, making the condition `$true` when the password is invalid rather than valid
+* By using the `-not` operator the logic reads as "if the password is NOT valid"   when `checkPassword` returns `$false` (invalid password) `-not $false` become `$true` executing the code within the `if` statement
