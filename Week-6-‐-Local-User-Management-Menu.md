@@ -93,4 +93,12 @@ The `checkPassword` function validates that the user-give password meets minimum
 <img width="496" height="66" alt="image" src="https://github.com/user-attachments/assets/359495ec-02c5-4033-b66a-8d3eb9a01bf1" />
 
 
-**2. ** 
+**2. Converting SecureString to Plain Text**
+
+`$plainPassword = [System.Runtime.InteropServices.Marshal]::PtrToStringAuto([System.Runtime.InteropServices.Marshal]::SecureStringToBSTR($password))`
+
+* Converts the user given password back into a regular string variable that can be used, and or examined with length checks and pattern matching, and stores it in `$plainPassword`
+
+**3. Validating Password Requirements**
+
+<img width="301" height="78" alt="image" src="https://github.com/user-attachments/assets/3a4cf3a7-bb56-4d14-b836-dd203fcfb1b3" />
