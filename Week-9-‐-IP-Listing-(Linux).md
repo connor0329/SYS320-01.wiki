@@ -73,5 +73,5 @@
 * `-lt` numeric comparison operator meaning "less than"
 
 
-### [Print Responding IPs](#add-code-to-your-script-that-pings-all-the-ip-addresses-in-the-user-given-network-prefix-and-prints-all-the-ones-that-gave-a-response)
+### [Print Responding IPs](#3-add-code-to-your-script-that-pings-all-the-ip-addresses-in-the-user-given-network-prefix-and-prints-all-the-ones-that-gave-a-response)
 
