@@ -25,4 +25,31 @@
 * `-ne` is a numeric comparison operator meaning "not equal to"
    * Used inside brackets `[ ]` for conditionals
 * `$0` automatically contains the name of the script being used
-   * Uf you type `bash IPList.bash`, then `$0` will be `IPList.bash`
+   * If you type `bash IPList.bash`, then `$0` will be `IPList.bash`
+* `&&` works as the next command only executes if the prior conditional or command runs or is met
+* This entire line checks if exactly one argument was provided 
+
+
+**2. Capturing User Input**
+
+`prefix=$1`
+
+* `$1` is a positional parameter containing the first argument (Ex: 10.0.17)
+   * $2 would be the second argument given, and $3 the third, so on
+* This assignment stores whatever the user typed after the script name into a variable, `prefix`
+   * Example: `bash IPList.bash 10.0.17` makes `$1` equal "10.0.17"
+
+**3. For Loop with Range**
+
+`for i in {0..255}`
+
+* `{0..255}` is a brace expansion that generates all numbers from 0-255
+   * A /24 network means the first 24 bits are the network portion (8.8.8.), leaving 8 buts for hosts which gives 256 possible addresses
+* The loop variable `i` automatically takes each value in the sequence, one at a time
+
+**Variable Concatenation (within the For Loop)**
+
+`echo "$prefix.$i"`
+
+* `"$prefix.$i"` replaces `$prefix` and `$i` with their values
+   * Example: if `prefix="10.0.17"` and `i=5`, this outputs `10.0.17.5`
