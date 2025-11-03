@@ -16,3 +16,13 @@
 
 ### [Initial Script](#1-complete-the-script-below)
 
+**1. Argument Validation**
+
+`[ $# -ne 1 ] && echo "Usage: $0 <Prefix>" && exit 1`
+
+* `$#` is a special variable that automatically counts how many arguments were passed when the script was executed
+   * If you run `bash script.sh arg1 arg2`, then `$#` equals 2 (arg1 (1) + arg2(1) = 2)
+* `-ne` is a numeric comparison operator meaning "not equal to"
+   * Used inside brackets `[ ]` for conditionals
+* `$0` automatically contains the name of the script being used
+   * Uf you type `bash IPList.bash`, then `$0` will be `IPList.bash`
