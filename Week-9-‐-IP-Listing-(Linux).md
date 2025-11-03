@@ -62,3 +62,11 @@
 
 
 ### [Verifying User Input](#2-add-lines-that-verify-the-user-input-provided-is-at-least-5-characters)
+
+**1. String Length Validation**
+
+`[ ${#prefix} -lt 5 ] &&`
+
+* `${#variable}` special parameter syntax that return the number of characters in a variable's value
+* `-lt` numeric comparison operator meaning "less than"
+
