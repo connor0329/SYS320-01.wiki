@@ -12,6 +12,12 @@
 <img width="414" height="170" alt="image" src="https://github.com/user-attachments/assets/4223fbe4-2640-4c76-a8ae-fcded77fa62f" />
 
 
+### 2. Add lines that verify the user input provided is at least 5 characters
+
+<img width="308" height="108" alt="image" src="https://github.com/user-attachments/assets/10bd64f9-5a26-481e-adb5-170a4ca19d4a" />
+
+
+
 # Breakdown of Code
 
 ### [Initial Script](#1-complete-the-script-below)
@@ -47,9 +53,12 @@
    * A /24 network means the first 24 bits are the network portion (8.8.8.), leaving 8 buts for hosts which gives 256 possible addresses
 * The loop variable `i` automatically takes each value in the sequence, one at a time
 
-**Variable Concatenation (within the For Loop)**
+**3A. Variable Concatenation (within the For Loop)** 
 
 `echo "$prefix.$i"`
 
 * `"$prefix.$i"` replaces `$prefix` and `$i` with their values
    * Example: if `prefix="10.0.17"` and `i=5`, this outputs `10.0.17.5`
+
+
+### [Verifying User Input](#2-add-lines-that-verify-the-user-input-provided-is-at-least-5-characters)
