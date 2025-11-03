@@ -19,6 +19,8 @@
 
 ### 3. Add code to your script that pings all the IP addresses in the user given network prefix and prints all the ones that gave a response
 
+<img width="309" height="112" alt="image" src="https://github.com/user-attachments/assets/94355986-b79d-49e7-a70b-bff5eb701d3e" />
+
 
 # Breakdown of Code
 
