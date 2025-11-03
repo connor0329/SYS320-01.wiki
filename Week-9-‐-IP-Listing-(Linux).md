@@ -77,3 +77,15 @@
 
 ### [Print Responding IPs](#3-add-code-to-your-script-that-pings-all-the-ip-addresses-in-the-user-given-network-prefix-and-prints-all-the-ones-that-gave-a-response)
 
+**1. Filtering with `grep` and `awk`**
+
+`grep "64 bytes from" | awk '{print $4}' | tr -d ':'`
+
+* `grep "64 bytes from"` is a literal string search that matches only successful ping response lines
+   * Failed pings won't contain that phrase
+* `awk '{print $4}'` awk is a text processing language that by default splits white space or "spaces" into fields
+   * `$4` refers to the fourth field (word) in each line
+   * In the line "64 bytes from 10.0.17.5: icmp_seq=1...", the fourth word is "10.0.17.15:"
+* `tr -d ':'` uses the "translate" command with `-d`(delete) flag, which removes all occurrences of the colon character ":"
+
+
