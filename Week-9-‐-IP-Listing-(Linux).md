@@ -17,6 +17,8 @@
 <img width="308" height="108" alt="image" src="https://github.com/user-attachments/assets/10bd64f9-5a26-481e-adb5-170a4ca19d4a" />
 
 
+### 3. Add code to your script that pings all the IP addresses in the user given network prefix and prints all the ones that gave a response
+
 
 # Breakdown of Code
 
@@ -69,4 +71,7 @@
 
 * `${#variable}` special parameter syntax that return the number of characters in a variable's value
 * `-lt` numeric comparison operator meaning "less than"
+
+
+### [Print Responding IPs](#add-code-to-your-script-that-pings-all-the-ip-addresses-in-the-user-given-network-prefix-and-prints-all-the-ones-that-gave-a-response)
 
