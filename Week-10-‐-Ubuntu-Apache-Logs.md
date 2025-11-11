@@ -27,3 +27,7 @@
 
 ### [`basic_access_intruder.bash`](#2-create-a-script-basic_access_intruderbash-that-simulates-repeated-web-access-by-using-curl-to-connect-to-a-local-apache-web-server-20-times)
 
+
+### [`lecture.bash`](#3. Create a script, `lecture.bash`, that only displays IP address and page name for records that indicate access to page2.html
+)
+
