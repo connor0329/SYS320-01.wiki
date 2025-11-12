@@ -16,7 +16,7 @@
 
 <img width="395" height="49" alt="image" src="https://github.com/user-attachments/assets/09ef0497-1114-4ce7-bf9f-9494f742141a" />
 
-### 4. Create a function within `lecture.bash`, called `pageCount`, that returns how many times each page was accessed
+### 4. Create a function within `lecture.bash`, called `getAllLogs`, that returns how many times each page was accessed
 
 
 
@@ -63,4 +63,12 @@ Bash script that filter Apache access logs to display only IP addresses and page
 * `echo "$results"` Displays the stored output to the terminal
 
 
-### [`function pageCount`](#4-create-a-function-within-lecturebash-called-pagecount-that-returns-how-many-times-each-page-was-accessed)
+### [`function getAllLogs`](#4-create-a-function-within-lecturebash-called-pagecount-that-returns-how-many-times-each-page-was-accessed)
+
+**Purpose**
+
+Bash function that analyzes Apache access logs to count and display how many times each page was accessed on the web server
+
+`function page count(){
+    sudo cat "file" | awk '{print $7}' | sort | uniq -c
+}`
