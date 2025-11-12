@@ -69,6 +69,8 @@ Bash script that filter Apache access logs to display only IP addresses and page
 
 Bash function that analyzes Apache access logs to count and display how many times each page was accessed on the web server
 
-`function page count(){`
-    `sudo cat "file" | awk '{print $7}' | sort | uniq -c`
-`}`
+<img width="301" height="66" alt="image" src="https://github.com/user-attachments/assets/ddd89159-6fca-448e-978f-0f8707bbd68e" />
+
+* `sudo cat "file | awk '{print $7}'` Reads Apache log file with elevated privileges and extracts field 7 (requested page path) from each entry
+* `sort | uniq -c` Alphabetically sorts page names, which groups duplicates together, then counts the occurrences of the duplicates and displays the count for each unique page
+
