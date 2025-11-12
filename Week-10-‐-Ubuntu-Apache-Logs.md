@@ -36,10 +36,31 @@
 
 ### [`basic_access_intruder.bash`](#2-create-a-script-basic_access_intruderbash-that-simulates-repeated-web-access-by-using-curl-to-connect-to-a-local-apache-web-server-20-times)
 
+**Purpose**
 
+Bash script that simulates repeated web access by using curl to connect to the local Apache web server 20 times
 
+<img width="182" height="73" alt="image" src="https://github.com/user-attachments/assets/1c209040-f45d-4eb8-95af-e3a35fc9bb00" />
 
+* `for i in {1..20}` creates a loop that iterates exactly 20 times
+* `curl 10.0.17.29` makes HTTP request to the local Apache server each iteration
+   * Each curl execution creates a new entry in `/var/log/apache2/access.log`
 
 
 ### [`lecture.bash`](#3-create-a-script-lecturebash-that-only-displays-ip-address-and-page-name-for-records-that-indicate-access-to-page2html)
 
+**Purpose**
+
+Bash script that filter Apache access logs to display only IP addresses and page names for records accessing `page2.html`
+
+<img width="425" height="72" alt="image" src="https://github.com/user-attachments/assets/bf56067c-ffe8-4e4a-a518-858cba2176cf" />
+
+* `file="/var/log/apache2/access.log"` creates a variable, file, that stores the full oath to Apache's access log file
+* `sudo cat "file" | grep "page2"` Uses elevated privileges to read the log file, then pipes the output to `grep` which filter for only lines containing "page2"
+* `awk '{print $1, $7}'` Processes the above filtered results by extracting field 1 (IP address) and field 7 (requested page path) for each line
+* `tr -f "/"` Removes all forward slashes from the output to clean up page names
+   * Turns "/page2.html" into "page2.html"
+* `echo "$results"` Displays the stored output to the terminal
+
+
+### [`function pageCount`](#4-create-a-function-within-lecturebash-called-pagecount-that-returns-how-many-times-each-page-was-accessed)
