@@ -24,8 +24,19 @@
 
 ### [Setting up Apache2](#1-access-the-default-apache-2-webpage)
 
+**1. Installing Apache**
+
+`sudo apt-get install apache2`
+
+**2. Starting and checking status of Apache**
+
+`service apache2 start`
+`service apache2 status`
+
 
 ### [`basic_access_intruder.bash`](#2-create-a-script-basic_access_intruderbash-that-simulates-repeated-web-access-by-using-curl-to-connect-to-a-local-apache-web-server-20-times)
+
+
 
 
 ### [`lecture.bash`](#3-create-a-script-lecturebash-that-only-displays-ip-address-and-page-name-for-records-that-indicate-access-to-page2html)
