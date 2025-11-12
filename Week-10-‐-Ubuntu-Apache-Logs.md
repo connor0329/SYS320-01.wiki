@@ -39,5 +39,7 @@
 
 
 
+
+
 ### [`lecture.bash`](#3-create-a-script-lecturebash-that-only-displays-ip-address-and-page-name-for-records-that-indicate-access-to-page2html)
 
