@@ -25,4 +25,4 @@
    * `sort -n` sorts the extracted page names numerically to group identical copies together
    * `uniq -c` removes duplicate entries and give each unique page its count number of how many times it appeared
 
-### 
+### ['function frequentVisitors'](#2-function-frequentvisitors)
