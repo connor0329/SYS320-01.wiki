@@ -65,5 +65,13 @@ Function that filters the histogram output to display only IP addresses that hav
 
 ### [`function suspiciousVisiters`](#3-function-suspiciousvisiters)
 
+Function that identifies and counts IP addresses that have accessed suspicious URLs or paths listed in the indicators of compromise file, `ioc.txt`
 
+`tail $logFile | egrep -i -f ioc.txt | cut -d " " -f 1 | sort | uniq -c`
 
+* `tail $logFile` reads the Apache access log file 
+* `egrep -i -f ioc.txt` searches the log for any pattern listed in the ioc.txt file (/bin/bash)
+   * `-f ioc.txt` tells egrep to read search patterns from the ioc.txt file
+   * `-i` makes the search case-insensitive 
+* `cut -d " " -f 1` extracts the first field (IP Address) from each suspicious log entry
+* `uniq -c` removes duplicate IPs and prepends each unique IP with the count of how many times it appeared
