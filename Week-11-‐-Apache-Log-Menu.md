@@ -70,7 +70,7 @@ Function that identifies and counts IP addresses that have accessed suspicious U
 `tail $logFile | egrep -i -f ioc.txt | cut -d " " -f 1 | sort | uniq -c`
 
 * `tail $logFile` reads the Apache access log file 
-* `egrep -i -f ioc.txt` searches the log for any pattern listed in the ioc.txt file (/bin/bash)
+* `egrep -i -f ioc.txt` searches the logs in `$logFile` for any pattern listed in the ioc.txt file (/bin/bash)
    * `-f ioc.txt` tells egrep to read search patterns from the ioc.txt file
    * `-i` makes the search case-insensitive 
 * `cut -d " " -f 1` extracts the first field (IP Address) from each suspicious log entry
