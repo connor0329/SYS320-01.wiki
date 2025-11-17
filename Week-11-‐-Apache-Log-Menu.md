@@ -16,7 +16,7 @@
 
 # Breakdown of Lab
 
-### ['function displayOnlyPages'](#1-function-displayOnlyPages)
+### [`function displayOnlyPages`](#1-function-displayOnlyPages)
 
 <img width="223" height="27" alt="image" src="https://github.com/user-attachments/assets/61300250-3a55-4195-8453-a5fc18d53180" />
 
@@ -25,4 +25,33 @@
    * `sort -n` sorts the extracted page names numerically to group identical copies together
    * `uniq -c` removes duplicate entries and give each unique page its count number of how many times it appeared
 
-### ['function frequentVisitors'](#2-function-frequentvisitors)
+### [`function frequentVisitors`](#2-function-frequentvisitors)
+
+Function that filters the histogram output to display only IP addresses that have visited the server more than 10 times in one single day
+
+**1. Calling Histogram and Processing Output**
+
+`histogram | while read -r line; do`
+
+* `histogram` calls an existing function within the Apache log menu file that outputs visit count per IP per day
+   * Expected histogram output: 15 192.168.1.102 01/Nov/2024
+* The output is then piped in a `while` loop that reads each line individually
+   * `read -r line` reads each line of the histogram output and, stores the line in the `$line variable`
+
+**2. Extracting the Visit Count**
+
+`local count=$(echo "$line" | cut -d " " -f 1)`
+
+* `echo "$line"` outputs the current line being processed
+* `cut -d " " -f 1` extracts the first field, which is the visit count, of the line being processed
+* The extracted count is stored in the local variable `$count`
+
+**3. Filtering Based on Visit Threshold**
+
+<img width="106" height="20" alt="image" src="https://github.com/user-attachments/assets/660db4b5-8137-4212-82db-8e73e2ce1a58" />
+
+* Checks if the visit count is greater than 10 using the `-gt` operator
+* If the condition is true, `echo "$line"` prints the whole line showing only the IPs along with their count and day that have high visit frequency
+   * Only IPs with more than 10 visits per day are shown
+
+
