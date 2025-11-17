@@ -13,6 +13,14 @@
 
 <img width="217" height="69" alt="image" src="https://github.com/user-attachments/assets/a85ba8ca-ccb4-4eef-8851-e27681d7d04e" />
 
+### 3. function suspiciousVisiters
+
+<img width="127" height="75" alt="image" src="https://github.com/user-attachments/assets/f21b3669-443d-45c1-bc2c-b79a584116fd" />
+
+<img width="285" height="28" alt="image" src="https://github.com/user-attachments/assets/603e1279-122c-49e2-a79e-c22c40c392d4" />
+
+
+
 
 # Breakdown of Lab
 
@@ -53,5 +61,9 @@ Function that filters the histogram output to display only IP addresses that hav
 * Checks if the visit count is greater than 10 using the `-gt` operator
 * If the condition is true, `echo "$line"` prints the whole line showing only the IPs along with their count and day that have high visit frequency
    * Only IPs with more than 10 visits per day are shown
+
+
+### [`function suspiciousVisiters`](#3-function-suspiciousvisiters)
+
 
 
